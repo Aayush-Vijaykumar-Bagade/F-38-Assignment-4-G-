@@ -1,0 +1,40 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background-color:navy;
+    
+
+}
+p{
+    color: white;
+    text-align: justify;
+}
+.d1{
+    padding: 30px;
+    /* margin-top:40px; */
+    /* border: 1px solid black; */
+}
+h2{
+    color: lightseagreen;
+}
+.d2{
+    padding: 30px;
+    /* border: 1px solid red; */
+    display: flex;
+    flex-wrap: wrap;
+}
+.box{
+    height: 60px;
+    width: 200px;
+    border: 1px solid white;
+    border-radius: 30px;
+    padding: 10px;
+    margin: 10px;
+    color: lightseagreen;
+}
